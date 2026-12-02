@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thank you &mdash; Receipt Processor</title>
+<style>
+:root{--bg:#0b0f14;--fg:#e6edf3;--dim:#9aa7b4;--acc:#4cc2ff;--card:#11161d;--line:#21262d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);
+font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:56px 24px}
+.led{display:inline-block;width:9px;height:9px;border-radius:50%;background:#3fb950;margin-right:8px}
+h1{font-size:1.9rem;margin:0 0 8px}h2{font-size:1.05rem;margin:34px 0 10px;color:var(--acc)}
+p{color:var(--dim);margin:0 0 12px}a{color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0}
+ul{margin:8px 0 0 18px;padding:0}li{margin:6px 0;color:var(--fg)}
+pre{background:#0d1117;border:1px solid var(--line);border-radius:8px;padding:14px;overflow:auto;
+color:#c9d1d9;font:13px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace}
+code{font:13px ui-monospace,SFMono-Regular,Consolas,monospace}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:.85rem}
+.tag{color:#3fb950;font-size:.85rem}
+</style></head><body><div class="wrap">
+<p class="tag"><span class="led"></span>Payment received</p>
+<h1>Receipt Processor is yours &mdash; here it is</h1>
+<p>Extracts vendor, invoice number, date, currency and total from vendor receipt emails.</p>
+
+<h2>Your files</h2>
+<div class="card"><ul><li><a href="process.py">process.py</a></li>
+<li><a href="SPEC.md">SPEC.md</a></li>
+<li><a href="README.md">README.md</a></li>
+<li><a href="demo.html">demo.html</a></li>
+<li><a href="test_receipt_processor.py">test_receipt_processor.py</a></li></ul></div>
+
+<h2>Quickstart</h2>
+<pre>python process.py
+python -m unittest test_receipt_processor -v   # the acceptance tests
+</pre>
+
+<h2>Your licence</h2>
+<div class="card">
+<p><strong>One company, unlimited internal use, no expiry.</strong> You may use, modify and
+deploy this inside your own organisation and in work you deliver to your own clients.
+You may not resell, redistribute or republish the source as a product of its own.</p>
+<p>Twelve months of fixes come with it. Send a bug with a reproducing input and you get a
+corrected file back; if the fix is wrong, the price is refunded.</p>
+<p>Full terms: <a href="LICENSE-COMMERCIAL.md">LICENSE-COMMERCIAL.md</a></p>
+</div>
+
+<h2>Problems, invoices, refunds</h2>
+<p>Reply to the Stripe receipt you received, or write to
+<a href="mailto:derbaroser@gmail.com">derbaroser@gmail.com</a> with the order reference from that receipt.
+Invoices with VAT details are issued on request. Refund policy:
+<a href="https://derbaroser-eng.github.io/store/">store page</a> &middot; no questions inside 14 days, because a tool that
+does not fit your pipeline is worthless to you.</p>
+
+<footer>Paid by card through Stripe. No subscription, no account, no telemetry.
+<a href="https://derbaroser-eng.github.io/store/">Back to the store</a></footer>
+</div></body></html>
